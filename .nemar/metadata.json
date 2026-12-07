@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Reward biases spontaneous neural reactivation during sleep",
+  "description": "Simultaneous EEG-fMRI dataset from 18 participants who played two games (a face game and a maze game) during wakefulness in a 3T MRI scanner, with one game randomly assigned as rewarded. Participants then slept in the scanner with 64-channel EEG for 1-2 hours. A decoding classifier trained on wake-game fMRI data was applied to sleep data to test whether reward biases spontaneous neural reactivation, and memory for both tasks was tested the next day.",
+  "methods_description": "Participants performed FACE and MAZE games interleaved with rest and preparation periods during 3T fMRI, followed by a 1-2 hour sleep session with simultaneous 64-channel EEG in the scanner. A classifier trained on game-session fMRI data was applied to sleep-session data, and a memory test for both tasks was performed the next day. Acquisitions include task EPI sessions, a resting/sleep EPI session, sleep EEG, and a T1 anatomical image.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +16,33 @@
     "Dimitri Van De Ville": {},
     "Sophie Schwartz": {}
   },
+  "keywords": [
+    {
+      "term": "EEG-fMRI"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "reward"
+    },
+    {
+      "term": "memory consolidation"
+    },
+    {
+      "term": "neural reactivation"
+    },
+    {
+      "term": "decoding"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds003574.v1.0.2",
@@ -56,12 +85,12 @@
       "award_number": "NRF-2017R1A2B4005305"
     }
   ],
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "eeg",
     "func"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
     "17.82 GB (80 files)"
   ],
@@ -73,35 +102,6 @@
     ".md",
     ".tsv",
     ".yml"
-  ],
-  "description": "Simultaneous EEG-fMRI dataset from 18 participants who played two games (a face game and a maze game) during wakefulness in a 3T MRI scanner. One game was randomly assigned to be won (reward) and the other lost (no reward). Participants then slept in the scanner with 64-channel EEG for 1-2 hours. A classifier trained on game-session data was applied to sleep-session fMRI to examine reward-biased spontaneous neural reactivation, and memory for both tasks was tested the next day.",
-  "methods_description": "Participants performed the FACE and MAZE games interleaved with rest and preparation periods during fMRI at 3T. After the game session, 64 EEG electrodes were placed and participants slept in the MRI for 1-2 hours with simultaneous EEG. A decoding classifier trained on wake game-session data was applied to sleep-session fMRI data. A memory test on both tasks was done the next day. The dataset includes task EPI sessions, a resting/sleep EPI session, an EEG file for the sleep session, and a T1 anatomical image.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fMRI"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Reward",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
-    },
-    {
-      "term": "memory consolidation"
-    },
-    {
-      "term": "neural reactivation"
-    },
-    {
-      "term": "decoding"
-    }
   ],
   "source_hash": "be8257245d0ee4566c4b5f6435e156cd3cfcc27fad3cc30bb078cbb9c464f9df"
 }
